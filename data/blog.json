@@ -1,0 +1,31 @@
+{
+  "title": "My college life: a journey of growth and learning",
+  "intro": "My time at Jawaharlal Nehru Technological University Gurajada Vizianagaram (JNTU-GV) was transformative. College was more than academics: it was a platform for skill development, professional growth and personal change.",
+  "sections": [
+    {
+      "title": "Academics: a constant learning curve",
+      "body": "I joined the B.Tech in Information Technology as a lateral-entry student after my diploma. Over those three years I explored cybersecurity, database management, web development, artificial intelligence and machine learning. Each semester brought new challenges and pushed me to improve my problem-solving."
+    },
+    {
+      "title": "Internships: first steps into the industry",
+      "body": "Internships in cybersecurity, software testing and full-stack development gave me real-world exposure and helped bridge the gap between theory and practice."
+    },
+    {
+      "title": "Projects: learning by building",
+      "points": [
+        "Full-stack web development: websites and RESTful APIs",
+        "Cybersecurity: real-time threat analysis and malware detection",
+        "AI and machine learning: AI-based traffic management solutions"
+      ]
+    },
+    {
+      "title": "Beyond the classroom",
+      "body": "I contributed to the official JNTU-GV website as a full-stack developer and served as a coordinator for the WebBlaze workshop."
+    },
+    {
+      "title": "What came next",
+      "body": "Towards graduation I focused on Linux, AWS and DevOps. In November 2025 I was appointed Programmer (Data Processing Officer) at the Digital Monitoring Cell of JNTU-GV, where I now build and run university systems."
+    }
+  ],
+  "closing": "Those years made me a better problem-solver, a more confident professional and a lifelong learner."
+}

@@ -8,11 +8,13 @@ export default function Hero() {
     <section id="home" className="scroll-mt-24 py-12 sm:py-20">
       <div className="flex flex-col-reverse gap-10 md:flex-row md:items-center md:justify-between">
         <div className="max-w-2xl">
-          <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
-            <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
-            Open to opportunities
-          </p>
-          <h1 className="mt-6 text-5xl font-bold tracking-tight text-white sm:text-6xl">{profile.name}</h1>
+          {profile.availability && (
+            <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-300">
+              <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
+              {profile.availability}
+            </p>
+          )}
+          <h1 className="text-5xl font-bold tracking-tight text-white sm:text-6xl">{profile.name}</h1>
           <p className="mt-3 text-xl font-medium text-slate-200">{profile.title}</p>
           <p className="text-slate-400">{profile.organisation}</p>
           <p className="mt-6 text-lg leading-relaxed text-slate-300">{profile.summary}</p>
