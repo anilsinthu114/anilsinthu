@@ -1,66 +1,64 @@
-import React from "react";
-import Footer from "../components/Footer";
-import Navbar from "../components/Navbar";
+import Head from 'next/head';
+import Link from 'next/link';
+
+const sections = [
+  {
+    title: 'Academics: a constant learning curve',
+    body: 'I joined the B.Tech in Information Technology as a lateral-entry student after my diploma. Over those three years I explored cybersecurity, database management, web development, artificial intelligence and machine learning. Each semester brought new challenges and pushed me to improve my problem-solving.',
+  },
+  {
+    title: 'Internships: first steps into the industry',
+    body: 'Internships in cybersecurity, software testing and full-stack development gave me real-world exposure and helped bridge the gap between theory and practice.',
+  },
+  {
+    title: 'Projects: learning by building',
+    list: [
+      ['Full-stack web development', 'websites and RESTful APIs'],
+      ['Cybersecurity', 'real-time threat analysis and malware detection'],
+      ['AI and machine learning', 'AI-based traffic management solutions'],
+    ],
+  },
+  {
+    title: 'Beyond the classroom',
+    body: 'I contributed to the official JNTU-GV website as a full-stack developer and served as a coordinator for the WebBlaze workshop.',
+  },
+  {
+    title: 'What came next',
+    body: 'Towards graduation I focused on Linux, AWS and DevOps. In November 2025 I was appointed Programmer (Data Processing Officer) at the Digital Monitoring Cell of JNTU-GV, where I now build and run university systems.',
+  },
+];
 
 export default function Blog() {
-
   return (
-    <>
-    <Navbar/>
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-purple-50 to-pink-50 py-10">
-      <div className="max-w-15xl mx-auto px-4 md:px-8 bg-white shadow-lg rounded-lg p-6 md:p-12">
-        
-        <h1 className="text-3xl md:text-4xl font-bold text-center mb-6 text-gray-900">
-          My College Life – A Journey of Growth and Learning
-        </h1>
-
-        <p className="text-gray-700 leading-relaxed text-small">
-          My journey at <strong>Jawaharlal Nehru Technological University Gurajada Vizianagaram (JNTUGV)</strong>
-          has been a transformative experience filled with learning, challenges, and opportunities. Over the past four years,
-          college has been more than just academics—it has been a platform for skill development, professional growth, and
-          personal transformation.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">Academics – A Constant Learning Curve</h2>
-        <p className="text-gray-700 leading-relaxed text-small">
-          During my B.Tech, I explored various technical domains, including <strong>Cybersecurity, Database Management,
-          Web Development, Artificial Intelligence, and Machine Learning</strong>. Each semester introduced new challenges,
-          pushing me to enhance my problem-solving skills.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">Internships – The First Step into the Industry</h2>
-        <p className="text-gray-700 leading-relaxed text-small">
-          My internships in <strong>Cybersecurity, Software Testing, and Full-Stack Development</strong> provided real-world
-          exposure and helped bridge the gap between theoretical knowledge and practical applications.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">Projects – A Practical Approach to Learning</h2>
-        <ul className="list-disc list-inside text-gray-700 leading-relaxed text-small pl-4 md:pl-6">
-          <li><strong>Full-Stack Web Development Projects</strong> – Building websites, developing RESTful APIs</li>
-          <li><strong>Cybersecurity Projects</strong> – Real-time threat analysis, malware detection</li>
-          <li><strong>AI & ML Projects</strong> – AI-based traffic management solutions</li>
-        </ul>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">College Activities – Leadership and Engagement</h2>
-        <p className="text-gray-700 leading-relaxed text-small">
-          Beyond academics, I actively contributed to <strong>developing the official JNTUGV University website as a Full-Stack Developer</strong>
-          and also served as a <strong>coordinator for a React.js workshop</strong>.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">Placements – Preparing for the Next Step</h2>
-        <p className="text-gray-700 leading-relaxed text-small">
-          As I approach the final phase of my college life, I have been focusing on strengthening my skills in <strong>Linux, AWS, and DevOps</strong>.
-        </p>
-
-        <h2 className="text-xl font-semibold mt-8 text-gray-800">Conclusion – Four Years of Growth and Experience</h2>
-        <p className="text-gray-700 leading-relaxed text-small">
-          These four years have shaped me into a better problem-solver, a more confident professional, and a lifelong learner.
-          <strong>My college life will always remain a memorable chapter in my journey.</strong>
-        </p>
-      </div>
-    </div>
-    <Footer/>
-    </>
+    <article className="mx-auto max-w-3xl py-12 sm:py-20">
+      <Head>
+        <title key="title">My College Journey | Anil Sinthu</title>
+      </Head>
+      <p className="text-sm font-semibold uppercase tracking-widest text-emerald-400">Blog</p>
+      <h1 className="mt-2 text-3xl font-bold tracking-tight text-white sm:text-4xl">My college life: a journey of growth and learning</h1>
+      <p className="mt-6 text-lg leading-relaxed text-slate-300">
+        My time at Jawaharlal Nehru Technological University Gurajada Vizianagaram (JNTU-GV) was transformative. College was
+        more than academics: it was a platform for skill development, professional growth and personal change.
+      </p>
+      {sections.map((section) => (
+        <section key={section.title} className="mt-10">
+          <h2 className="text-xl font-semibold text-white">{section.title}</h2>
+          {section.body && <p className="mt-3 leading-relaxed text-slate-300">{section.body}</p>}
+          {section.list && (
+            <ul className="mt-3 list-disc space-y-2 pl-5 text-slate-300 marker:text-emerald-400">
+              {section.list.map(([name, detail]) => (
+                <li key={name}><strong className="text-white">{name}:</strong> {detail}</li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+      <p className="mt-10 border-t border-white/10 pt-6 leading-relaxed text-slate-300">
+        Those years made me a better problem-solver, a more confident professional and a lifelong learner.
+      </p>
+      <Link href="/#projects" className="mt-6 inline-block text-sm font-medium text-emerald-400 hover:text-emerald-300">
+        See what I have built since →
+      </Link>
+    </article>
   );
-  
 }

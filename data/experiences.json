@@ -1,54 +1,47 @@
 [
   {
-    "title": "Platform Engineer & Server Administrator",
-    "company": "Digital Monitoring Cell - JNTU-GV",
-    "location": "Vizianagaram, Andhra Pradesh",
-    "image": "/images/jntugv_logo.jpg",
-    "period": "Sept 2024 - Present",
-    "description": "Solely orchestrating the end-to-end lifecycle of all university applications—from system architecture and scalable design to fully automated production deployment.",
+    "title": "Programmer (Data Processing Officer)",
+    "company": "Digital Monitoring Cell, JNTU-GV",
+    "period": "Nov 2025 – Present",
+    "location": "Vizianagaram",
     "achievements": [
-      "Solely direct application lifecycles across 10+ core structural platforms, encompassing massive legacy migrations, robust feature development, and entirely new fault-tolerant portals.",
-      "Architected the JNTU-GV E-Payment Gateway from the ground up to securely process thousands of high-volume financial transactions with zero-defect routing.",
-      "Manage complete, automated CI/CD DevOps pipelines across Nginx/Linux clusters, guaranteeing a rigorous 99.99% high-availability SLA for over 40,000 active students and faculty."
+      "Developed the university e-Payment portal and integrated it with SBI ePay.",
+      "Built the RUKF-IIBMP 2026 online admissions system and rebuilt the CPDFCI admissions portal.",
+      "Revamped and maintain the university website, its admin console and data services.",
+      "Built websites and portals for the Academic Audit and Academic Planning directorates, research, MoUs and RTI disclosures.",
+      "Administer university hosting (CloudPanel, Nginx, PM2, MySQL, SSL) and Google Workspace and Microsoft 365 accounts.",
+      "Examination Section (first three months): restored an IBM rack server that had been out of service for over three years and identified university gold medal awardees from student results."
     ]
   },
   {
-    "title": "Data Engineering & Platform Developer",
-    "company": "Software Development Cell (Examination Section) - JNTU-GV",
-    "location": "Vizianagaram, Andhra Pradesh",
-    "image": "/images/jntugv_logo.jpg",
-    "period": "Sept 2024 - Present",
-    "description": "Concurrently engineering massive data pipelines and governmental APIs to securely process and distribute university-wide examination results.",
+    "title": "Full-Stack Developer & System Administrator (Intern)",
+    "company": "Digital Monitoring Cell, JNTU-GV",
+    "period": "Aug 2024 – Nov 2025",
+    "location": "Vizianagaram",
     "achievements": [
-      "Architect complex data aggregation systems specifically designed to parse, validate, and analyze extremely heavy datasets consisting of continuous university examination results.",
-      "Engineered highly secure, scalable RESTful API endpoints dedicated to issuing critical student result data directly to interconnected governmental data portals.",
-      "Ensured absolute data integrity and zero-defect query performance when handling the sensitive academic records of thousands of students under high load."
+      "Developed full-stack applications for research registration and administrative workflows.",
+      "Built React interfaces, backend APIs and database schemas.",
+      "Supported Linux application deployment and institutional content management systems."
     ]
   },
   {
-    "title": "Server Administrator & Full Stack Developer Intern",
-    "company": "Jawaharlal Nehru Technological University (JNTU-GV)",
-    "location": "Vizianagaram, Andhra Pradesh",
-    "image": "/images/jntugv_logo.jpg",
-    "period": "Feb 2024 - Aug 2024",
-    "description": "Collaborated with cross-functional development teams to build, seamlessly migrate, and harden the foundational digital architecture for JNTU-GV.",
+    "title": "Server Administrator & Full-Stack Developer Intern (Knowledge Transfer Period)",
+    "company": "JNTU-GV",
+    "period": "Feb 2024 – Aug 2024",
+    "location": "Vizianagaram",
     "achievements": [
-      "Engineered the central JNTU-GV CMS module and globally deployed 14 highly customized, high-traffic PHP university sub-domains sustaining 10,000+ daily concurrent requests.",
-      "Successfully executed 100% zero-downtime structural server migrations while aggressively monitoring high-load production clusters alongside development teams.",
-      "Developed robust RESTful backend architectures and enforced uncompromising cybersecurity algorithms (AES), completely securing confidential records for multi-tier administrative systems."
+      "Built the central CMS module and deployed 14 university sub-domains in PHP, handling 10,000+ daily requests.",
+      "Supported zero-downtime server migrations and secured confidential records with AES encryption."
     ]
   },
   {
-    "title": "Research Intern (Data Pipelines & Deep Learning)",
-    "college": "National Institute of Technology, Warangal",
-    "location": "Warangal, Telangana",
-    "image": "/images/nit_w.png",
-    "period": "May 2024 - July 2024",
-    "description": "Developed and trained highly optimized deep learning models for detecting pulmonary diseases from raw X-ray data.",
+    "title": "Research Intern (Full-time)",
+    "company": "National Institute of Technology, Warangal",
+    "period": "May 2024 – Jul 2024",
+    "location": "Remote",
     "achievements": [
-      "Built resilient data processing pipelines for large-scale computer vision datasets.",
-      "Architected Convolutional Neural Networks, aggressively tuning hyperparameters for optimal resource usage.",
-      "Achieved a 91% accuracy rate in multi-class classification (Covid-19, Tuberculosis, Pneumonia) on production-ready models."
+      "Trained CNNs to classify chest X-rays (COVID-19, tuberculosis, pneumonia), reaching 91% accuracy.",
+      "Built data processing pipelines for the image datasets."
     ]
   }
 ]

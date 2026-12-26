@@ -1,158 +1,182 @@
 [
   {
-    "title": "JNTU-GV E-Payment Gateway",
-    "description": "Sole architect and lead developer of the university's comprehensive E-Payment software. Managed end-to-end lifecycle including planning, architectural design, secure integrations, deployment, and ongoing server maintenance.",
-    "techStack": [
-      "Node.js",
-      "Express",
-      "Payment APIs",
-      "Server Admin"
-    ],
-    "link": "https://github.com/Jntu-Gurajada-Vizianagaram/jntugv-epay",
-    "icon": "FaServer",
-    "status": "Live",
-    "liveLink": "https://pay.jntugv.edu.in"
-  },
-  {
-    "title": "Digital Monitoring Cell (V1 & V2)",
-    "description": "Architected and engineered the central Digital Monitoring Cell platform for JNTU-GV. Led the initial development and subsequent V1 and V2 iterative scaling to monitor university-wide digital traffic.",
-    "techStack": [
-      "Node.js",
-      "Express",
-      "React",
-      "Analytics"
-    ],
-    "link": "",
-    "icon": "FaServer",
-    "status": "Live",
-    "liveLink": "https://dmc.jntugv.edu.in"
-  },
-  {
-    "title": "JNTU-GV Official Portal & CMS Console",
-    "description": "Co-developed the primary digital presence and enterprise portal for Jawaharlal Nehru Technological University Gurajada Vizianagaram. Continually deploying and maintaining this infrastructure as the University Server Administrator.",
+    "group": "university",
+    "title": "University Website",
+    "description": "Interface and mobile redesign of jntugv.edu.in, with pages served from university data services and automated deployment.",
     "techStack": [
       "React",
       "Node.js",
-      "MySQL",
-      "Server Admin"
-    ],
-    "link": "",
-    "icon": "FaServer",
-    "liveLink": "https://jntugv.edu.in",
-    "status": "Live"
-  },
-  {
-    "title": "Directorate of Research & Development Portal",
-    "description": "Engineered the official web portal for the DR&D department at JNTU-GV. Built robust architectures for handling research submissions, grants tracking, and faculty publications.",
-    "techStack": [
-      "Node.js",
-      "Express",
       "MySQL"
     ],
-    "link": "",
-    "icon": "FaDatabase",
-    "status": "Live",
-    "liveLink": "https://drnd.jntugv.edu.in"
+    "liveLink": "https://jntugv.edu.in"
   },
   {
-    "title": "Alumni Network Platform",
-    "description": "Co-developed the dedicated Alumni Portal Page and Job Opportunities Cell infrastructure for JNTU-GV, facilitating seamless career networking and job dispatching for thousands of graduates.",
-    "techStack": [
-      "Java",
-      "JSP",
-      "MySQL",
-      "Tomcat",
-      "Servlets",
-      "JDBC"
-    ],
-    "link": "",
-    "icon": "FaServer",
-    "liveLink": "https://alumni.jntugv.edu.in",
-    "status": "Live"
-  },
-  {
-    "title": "Job Opportunities Cell",
-    "description": "Co-developed the dedicated Alumni Portal Page and Job Opportunities Cell infrastructure for JNTU-GV, facilitating seamless career networking and job dispatching for thousands of graduates.",
+    "group": "university",
+    "title": "Admin Console & Data Services",
+    "description": "Publishing screens for notifications, gallery, staff roles and NSS, with QR codes in notification PDFs.",
     "techStack": [
       "React",
       "Node.js",
-      "REST API"
-    ],
-    "link": "https://github.com/Anithapalavalasa/career-navigator",
-    "icon": "FaServer",
-    "status": "Live",
-    "liveLink": "https://uyopportunities.jntugv.edu.in"
+      "REST APIs"
+    ]
   },
   {
-    "title": "PGCPAITL - Website & Application Manager",
-    "description": "Developed both the main website and the internal application manager for PGCPAITL, alongside a secure Internal E-Office administrative system and the dedicated web page for the Pharmacy department.",
+    "group": "university",
+    "title": "Admissions Portals",
+    "description": "RUKF-IIBMP 2026 applications with document upload, staged officer verification and reports. CPDFCI portal rebuilt with a step-by-step application and receipts.",
     "techStack": [
-      "Payment APIs",
       "Node.js",
-      "Auth",
-      "Internal Portals",
-      "Java",
-      "JSP",
-      "Tomcat"
+      "MySQL",
+      "File uploads"
     ],
-    "link": "https://github.com/anilsinthu114/pgcpaitl-app",
-    "icon": "FaLock",
-    "status": "Live",
-    "liveLink": "https://pgcpaitl.jntugv.edu.in"
+    "liveLink": "https://cpdfci.jntugv.edu.in"
   },
   {
-    "title": "ML Model Compression Architecture",
-    "description": "B.Tech Major Project: Researched and implemented adaptive compression strategies for code-centric NLP models. Overcame severe resource constraints (Intel Pentium, 8GB RAM) and strict VPS utilization limits through aggressive quantization and pruning to successfully complete model training and deployment.",
-    "techStack": [
-      "Python",
-      "TensorFlow",
-      "PyTorch",
-      "Model Compression",
-      "Transformers"
-    ],
-    "link": "https://github.com/anilsinthu-73/adaptive-compression-codebert",
-    "icon": "FaGithub",
-    "status": "Completed"
-  },
-  {
-    "title": "Enterprise Hotel Management API System",
-    "description": "Developed robust backend infrastructure for comprehensive hotel management. Built secure REST APIs handling reservations, real-time availability sync, and relational data architecture using MySQL.",
+    "group": "university",
+    "title": "Research & Development Portal",
+    "description": "Scholars, notifications, downloads and Ph.D. tracking for the Directorate of Research and Development.",
     "techStack": [
       "Node.js",
       "Express.js",
-      "MySQL",
-      "Authentication"
+      "MySQL"
     ],
-    "link": "https://github.com/anilsinthu73/waterdip-hotel-dashboard",
-    "icon": "FaGithub",
-    "status": "Completed",
-    "liveLink": "https://waterdip-hotel-dashboard.vercel.app/"
+    "liveLink": "https://drnd.jntugv.edu.in"
   },
   {
-    "title": "RRM PhD Registration Platform",
-    "description": "Engineered an end-to-end registration platform optimized for concurrent users. Designed dynamic MySQL schemas to handle complex form data and established a secure file ingestion pipeline.",
+    "group": "university",
+    "title": "Directorate of Academic Audit",
+    "description": "Academic audit portal that grew into the directorate website.",
+    "techStack": [
+      "Web portal"
+    ],
+    "liveLink": "https://daa.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "Directorate of Academic Planning",
+    "description": "Directorate website with syllabus organised by regulation.",
+    "techStack": [
+      "Web portal"
+    ],
+    "liveLink": "https://dap.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "MoU Portal",
+    "description": "Records of memoranda of understanding with administrator editing.",
+    "techStack": [
+      "Web portal"
+    ],
+    "liveLink": "https://mou.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "RTI & Public Disclosures",
+    "description": "Public disclosures portal with case handling and email notifications.",
+    "techStack": [
+      "Web portal",
+      "Email"
+    ],
+    "liveLink": "https://rti.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "Digital Monitoring Cell Website",
+    "description": "Redesigned around services and annual reports, and hosted on the university server.",
+    "techStack": [
+      "React",
+      "Node.js"
+    ],
+    "liveLink": "https://dmc.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "University Events Gallery",
+    "description": "Moved to a new technology stack and connected to university data.",
+    "techStack": [
+      "React",
+      "REST APIs"
+    ],
+    "liveLink": "https://events.jntugv.edu.in"
+  },
+  {
+    "group": "university",
+    "title": "College of Pharmaceutical Sciences",
+    "description": "College website with faculty and NSS pages.",
+    "techStack": [
+      "Web portal"
+    ]
+  },
+  {
+    "group": "university",
+    "title": "PGCPAITL Website & Applications",
+    "description": "Programme website and online application form.",
     "techStack": [
       "Node.js",
-      "Express",
-      "MySQL",
-      "File I/O"
+      "Authentication"
     ],
-    "link": "https://github.com/anilsinthu114/api-rrmregistrations",
-    "icon": "FaLock",
-    "status": "Completed",
-    "liveLink": "https://rrmregistartions.vercel.app/"
+    "liveLink": "https://pgcpaitl.jntugv.edu.in",
+    "link": "https://github.com/anilsinthu114/pgcpaitl-app"
   },
   {
-    "title": "Service Request Dispatch Engine",
-    "description": "Deployed a monolithic enterprise Java application for reliable service ticketing. Leveraged Servlets and JDBC with heavily optimized SQL transactions to guarantee absolute data consistency under load.",
+    "group": "university",
+    "title": "Alumni Network & Opportunities Portals",
+    "description": "Support for the alumni platform and the University Opportunities Portal, launched in February 2026.",
     "techStack": [
       "Java",
-      "MySQL",
-      "JDBC",
-      "Servlets"
+      "JSP",
+      "React",
+      "Node.js"
     ],
-    "link": "https://github.com/anilsinthu114/service-management-system",
-    "icon": "FaGithub",
-    "status": "Completed"
+    "liveLink": "https://uyopportunities.jntugv.edu.in",
+    "link": "https://github.com/Anithapalavalasa/career-navigator"
+  },
+  {
+    "group": "other",
+    "title": "Adaptive Compression for Code Models",
+    "description": "B.Tech major project: pruning and quantization of CodeBERT to train and deploy under tight hardware limits.",
+    "techStack": [
+      "Python",
+      "PyTorch",
+      "TensorFlow",
+      "Transformers"
+    ],
+    "link": "https://github.com/anilsinthu-73/adaptive-compression-codebert"
+  },
+  {
+    "group": "other",
+    "title": "Hotel Management API",
+    "description": "REST APIs for reservations and availability on a relational MySQL model.",
+    "techStack": [
+      "Node.js",
+      "Express.js",
+      "MySQL"
+    ],
+    "liveLink": "https://waterdip-hotel-dashboard.vercel.app/",
+    "link": "https://github.com/anilsinthu73/waterdip-hotel-dashboard"
+  },
+  {
+    "group": "other",
+    "title": "RRM PhD Registration",
+    "description": "Registration platform with dynamic MySQL schemas and secure file uploads.",
+    "techStack": [
+      "Node.js",
+      "Express.js",
+      "MySQL"
+    ],
+    "liveLink": "https://rrmregistartions.vercel.app/",
+    "link": "https://github.com/anilsinthu114/api-rrmregistrations"
+  },
+  {
+    "group": "other",
+    "title": "Service Request Management",
+    "description": "Java service ticketing application using Servlets, JDBC and transactional SQL.",
+    "techStack": [
+      "Java",
+      "Servlets",
+      "JDBC",
+      "MySQL"
+    ],
+    "link": "https://github.com/anilsinthu114/service-management-system"
   }
 ]

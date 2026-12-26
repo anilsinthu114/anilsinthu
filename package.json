@@ -10,7 +10,6 @@
   },
   "dependencies": {
     "@vercel/analytics": "^1.3.2",
-    "framer-motion": "^11.11.10",
     "next": "15.5.31",
     "react": "latest",
     "react-dom": "latest",

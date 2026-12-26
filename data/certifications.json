@@ -1,19 +1,15 @@
 [
   {
-    "name": "Appreciation Certificate as Full Stack Developer",
+    "name": "Certificate of Appreciation, Full-Stack Developer",
     "issuer": "JNTU-GV",
-    "date": "25 Feburary 2025",
-    "link": "",
-    "certificate_id": "",
-    "image": "/images/jntu.jpg",
-    "description": "Awarded for critical contributions to university-centric digital applications and platforms."
+    "date": "25 February 2025",
+    "description": "Awarded for contributions to university digital applications and platforms."
   },
   {
     "name": "Research Internship",
-    "issuer": "Dr. Mohammad Farukh Hasmi - National Institute of Technology, Warangal",
-    "description": "Conducted research on Detection of Covid-19, Tuberculosis and Pneumonia using X-ray images.",
-    "date": "May 2024 - July 2024",
-    "link": "https://drive.google.com/file/d/1MhgxtYribIpbph1YCwrw9Y73tHi93zIs/view?usp=drive_link",
-    "image": "/images/nit_warangal.jpg"
+    "issuer": "National Institute of Technology, Warangal",
+    "date": "May – July 2024",
+    "description": "Research under Dr. Mohammad Farukh Hasmi on detecting COVID-19, tuberculosis and pneumonia from X-ray images.",
+    "link": "https://drive.google.com/file/d/1MhgxtYribIpbph1YCwrw9Y73tHi93zIs/view?usp=drive_link"
   }
 ]

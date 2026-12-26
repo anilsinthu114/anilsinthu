@@ -1,40 +1,64 @@
-{
-  "skillCategories": [
-    {
-      "name": "Backend Development",
-      "skills": [
-        { "name": "Java", "level": 90, "icon": "FaJava" },
-        { "name": "Python", "level": 85, "icon": "FaPython" },
-        { "name": "Node.js", "level": 85, "icon": "FaNodeJs" },
-        { "name": "C", "level": 80, "icon": "SiC" }
-      ]
-    },
-    {
-      "name": "Databases & Caching",
-      "skills": [
-        { "name": "MySQL", "level": 85, "icon": "SiMysql" },
-        { "name": "PostgreSQL", "level": 75, "icon": "SiPostgresql" },
-        { "name": "MongoDB", "level": 70, "icon": "SiMongodb" },
-        { "name": "Redis/Caching", "level": 60, "icon": "FaDatabase" }
-      ]
-    },
-    {
-      "name": "DevOps & Infrastructure",
-      "skills": [
-        { "name": "Linux", "level": 85, "icon": "FaLinux" },
-        { "name": "Docker", "level": 75, "icon": "FaDocker" },
-        { "name": "Nginx", "level": 70, "icon": "FaServer" },
-        { "name": "AWS", "level": 65, "icon": "FaAws" }
-      ]
-    },
-    {
-      "name": "Tools & Protocols",
-      "skills": [
-        { "name": "Git", "level": 90, "icon": "FaGitAlt" },
-        { "name": "REST APIs", "level": 90, "icon": "FaPlug" },
-        { "name": "System Design", "level": 75, "icon": "FaProjectDiagram" },
-        { "name": "WebSockets", "level": 80, "icon": "FaNetworkWired" }
-      ]
-    }
-  ]
-}
+[
+  {
+    "name": "Languages",
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "Java",
+      "PHP",
+      "SQL"
+    ]
+  },
+  {
+    "name": "Backend",
+    "skills": [
+      "Node.js",
+      "Express.js",
+      "Flask",
+      "JSP & Servlets",
+      "REST APIs",
+      "Authentication & RBAC",
+      "Payment gateways"
+    ]
+  },
+  {
+    "name": "Frontend",
+    "skills": [
+      "React",
+      "HTML5",
+      "CSS3",
+      "Responsive design"
+    ]
+  },
+  {
+    "name": "Databases",
+    "skills": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB"
+    ]
+  },
+  {
+    "name": "Infrastructure",
+    "skills": [
+      "Linux (Ubuntu)",
+      "Nginx",
+      "CloudPanel",
+      "PM2",
+      "Docker",
+      "SSL/TLS",
+      "CI/CD"
+    ]
+  },
+  {
+    "name": "Administration & ML",
+    "skills": [
+      "Google Workspace",
+      "Microsoft 365",
+      "Git",
+      "CNNs",
+      "Model compression"
+    ]
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "name": "Anil Sinthu",
+  "title": "Programmer (Data Processing Officer)",
+  "organisation": "Digital Monitoring Cell, JNTU-GV",
+  "summary": "I build and run software for JNTU Gurajada Vizianagaram: the SBI ePay-integrated payment portal, admission systems, university websites and the servers they run on.",
+  "email": "anilsinthu114@gmail.com",
+  "github": "https://github.com/anilsinthu114",
+  "linkedin": "https://linkedin.com/in/anilsinthu",
+  "resume": "https://drive.google.com/file/d/1q9lum4ID1XdXD1z9lMfKGvZVVr1L1Ob6/view",
+  "stats": [
+    {
+      "value": "40,000+",
+      "label": "students and faculty served"
+    },
+    {
+      "value": "19",
+      "label": "university repositories, 2025–26"
+    },
+    {
+      "value": "14",
+      "label": "university sub-domains deployed"
+    },
+    {
+      "value": "2024",
+      "label": "building for JNTU-GV since"
+    }
+  ],
+  "featured": {
+    "title": "University e-Payment Portal",
+    "url": "https://pay.jntugv.edu.in",
+    "repo": "https://github.com/Jntu-Gurajada-Vizianagaram/jntugv-epay",
+    "role": "Sole developer and architect, with support from the SBI ePay team",
+    "problem": "Challan payments led to money reaching wrong accounts, duplicate payments, doubtful proofs and slow manual verification.",
+    "solution": "One online channel that settles each fee to its intended account and confirms it with SBI before issuing a receipt.",
+    "highlights": [
+      "SBI ePay integration with double verification",
+      "Multiple settlement accounts and e-receipts",
+      "Integration with the examination and CPDFCI portals",
+      "Admin panel, payment lifecycle policy and developer handbook"
+    ],
+    "status": "Live for PG Special Supplementary examination fees since December 2026",
+    "techStack": [
+      "Node.js",
+      "Express.js",
+      "MySQL",
+      "SBI ePay"
+    ]
+  }
+}
