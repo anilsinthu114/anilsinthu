@@ -2,6 +2,17 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { FaPaperPlane, FaSpinner } from 'react-icons/fa';
 
+// Declared outside the form so inputs keep focus across re-renders.
+const InputWrapper = ({ label, id, children }) => (
+  <div className="space-y-2">
+    <label htmlFor={id} className="block text-sm font-medium text-slate-300 ml-1 tracking-wide">{label}</label>
+    <div className="relative group/input">
+      <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/20 to-indigo-500/20 rounded-xl blur-[2px] opacity-0 group-focus-within/input:opacity-100 transition-opacity duration-300" />
+      {children}
+    </div>
+  </div>
+);
+
 export default function ContactForm() {
   const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -38,16 +49,6 @@ export default function ContactForm() {
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
-
-  const InputWrapper = ({ label, id, children }) => (
-    <div className="space-y-2">
-      <label htmlFor={id} className="block text-sm font-medium text-slate-300 ml-1 tracking-wide">{label}</label>
-      <div className="relative group/input">
-        <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/20 to-indigo-500/20 rounded-xl blur-[2px] opacity-0 group-focus-within/input:opacity-100 transition-opacity duration-300" />
-        {children}
-      </div>
-    </div>
-  );
 
   const inputClasses = "w-full bg-slate-900/50 backdrop-blur-sm border border-white/10 text-white rounded-xl px-4 py-3.5 focus:outline-none focus:border-emerald-500/50 transition-all duration-300 placeholder:text-slate-500 font-light relative z-10 shadow-[inset_0_2px_10px_rgba(0,0,0,0.3)]";
 

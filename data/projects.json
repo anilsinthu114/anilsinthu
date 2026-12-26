@@ -36,7 +36,7 @@
       "MySQL",
       "Server Admin"
     ],
-    "link": "private",
+    "link": "",
     "icon": "FaServer",
     "liveLink": "https://jntugv.edu.in",
     "status": "Live"
@@ -49,7 +49,7 @@
       "Express",
       "MySQL"
     ],
-    "link": "https://github.com/Jntu-Gurajada-Vizianagaram/jntugv-drnd",
+    "link": "",
     "icon": "FaDatabase",
     "status": "Live",
     "liveLink": "https://drnd.jntugv.edu.in"
@@ -65,7 +65,7 @@
       "Servlets",
       "JDBC"
     ],
-    "link": "private",
+    "link": "",
     "icon": "FaServer",
     "liveLink": "https://alumni.jntugv.edu.in",
     "status": "Live"
@@ -81,7 +81,7 @@
     "link": "https://github.com/Anithapalavalasa/career-navigator",
     "icon": "FaServer",
     "status": "Live",
-    "liveLink": "https://uyoppurtunites.jntugv.edu.in"
+    "liveLink": "https://uyopportunities.jntugv.edu.in"
   },
   {
     "title": "PGCPAITL - Website & Application Manager",
