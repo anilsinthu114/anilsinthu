@@ -25,13 +25,9 @@ export default function MyApp({ Component, pageProps }) {
         <meta property="og:image" content={`${siteUrl}/images/profile_sa.jpg`} />
         <meta name="twitter:card" content="summary" />
       </Head>
-      {Component.bare ? (
+      <Layout>
         <Component {...pageProps} />
-      ) : (
-        <Layout>
-          <Component {...pageProps} />
-        </Layout>
-      )}
+      </Layout>
     </div>
   );
 }
