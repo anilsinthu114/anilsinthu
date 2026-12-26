@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useRouter } from 'next/router';
 import profile from '../data/profile.json';
 import { primaryButton } from './ui';
 
@@ -7,6 +8,7 @@ const inputClass = 'w-full rounded-lg border border-white/15 bg-slate-950/60 px-
 
 export default function ContactForm() {
   const [form, setForm] = useState(empty);
+  const router = useRouter();
   const update = (e) => setForm({ ...form, [e.target.name]: e.target.value });
 
   // The site has no backend: the message is handed to the visitor's email app.
@@ -14,6 +16,7 @@ export default function ContactForm() {
     e.preventDefault();
     const body = `${form.message}\n\n${form.name}`;
     window.location.href = `mailto:${profile.email}?subject=${encodeURIComponent(form.subject)}&body=${encodeURIComponent(body)}`;
+    router.push('/success');
   };
 
   const field = (name, label, props) => (
